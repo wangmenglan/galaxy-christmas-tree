@@ -4,16 +4,20 @@ import { treeShareUrl } from '../storage/TreeShare.js';
 import { TreeShareDialog } from './TreeShareDialog.js';
 
 const GREETING_STORAGE_KEY = 'galaxy_tree_greeting';
-const BLESSING_STORAGE_KEY = 'galaxy_tree_blessing';
+const BLESSING_STORAGE_KEY = 'galaxy_tree_blessing_v2';
 
 const DEFAULT_BLESSING = {
-  to: 'TO: 亲爱的你',
+  to: 'TO: YOU',
   lines: [
-    '圣诞快乐！',
-    '但愿这个冬天，爱与好运同在，',
-    '在无法预料的未来里，',
-    '我们平安就好。',
-    '祝眉目舒展，顺问冬安。',
+    '遇见好天气',
+    '走向更广阔的未来',
+    '遇见不同的风',
+    '被治愈',
+    '被记住',
+    '永远健康、快乐、舒展',
+    '下一站',
+    '明朗!!!',
+    '开阔!!!',
   ],
 };
 
